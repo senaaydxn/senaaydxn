@@ -1,9 +1,7 @@
 <h1 align="center">✨ Sena Aydın | Personal Portfolio ✨</h1>
 
 <p align="center">
-  👩‍💻 UI/UX Designer | ✨ Frontend Developer
-  <br>
-  Passionate about creating visually stunning & user-friendly designs.
+  👩‍💻 Digital Product Development
 </p>
 
 <p align="center">
@@ -19,19 +17,25 @@
 ---
 
 ## 🚀 About Me
-I blend **aesthetics** with **functionality** to craft seamless digital experiences. My expertise spans across UI/UX design, frontend development.
 
-- 🎨 **Modern UI/UX Design**
-- 💻 **Frontend Development with Html, Css, Javascript and React.js**
-- 🎵 **Music Production, Sound Design & Singing**
-- 🖌️ **Branding & Graphic Design**
+As a **Computer Engineer**, I have professional experience in software development, UI/UX design and digital product development.
 
+I combine my technical background, design perspective and product development experience to create user-centered digital solutions. I have contributed to different stages of web and mobile projects, including product requirements evaluation, understanding user needs, interface design, frontend development and testing processes.
 
-## 🔥 Features of My Work
-✅ **Minimal & Modern Design**  
-✅ **Responsive & Interactive UI**  
-✅ **Smooth Animations & Transitions**  
-✅ **Fast & Optimized Performance**  
+- 💡 **Digital Product Development:** Product requirements, user needs, business analysis and product processes
+- 🎨 **UI/UX Design:** Figma, Design Systems, prototyping and responsive design
+- 💻 **Software Development:** HTML, CSS, JavaScript, React.js and Flutter
+- 📊 **Data & Technical Analysis:** SQL, JSON, APIs, Postman and Swagger
+- 🤖 **AI-Powered Production:** Research, analysis, visual creation and video production using AI tools
+
+## ✨ Features of My Work
+
+- ✅ User-centered and functional digital experiences
+- ✅ Modern, minimal and responsive interface designs
+- ✅ An approach that brings software, design and product processes together
+- ✅ Solutions based on user needs and product requirements
+- ✅ Web and mobile product development experience
+- ✅ AI-powered creative production and digital content
 
 
 ## 🚀 Live Demo  
@@ -47,8 +51,3 @@ I blend **aesthetics** with **functionality** to craft seamless digital experien
 🏀 **Dribbble:** [senaaydxn-dribbble-profile](https://dribbble.com/senaaydxn)  
 📺 **YouTube:** [senaaydxn-youtube-channel](https://www.youtube.com/@senaaydxn)
 
----
-
-<p align="center">
-  🌟 **Let's create something amazing together!** 🌟
-</p>
