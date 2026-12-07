@@ -1,1027 +1,584 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sena Aydın | Portfolio</title>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <nav class="navbar navbar-expand-lg navbar-dark">
-      <div class="container">
-        <img class="navbar-brand" src="assets/logo.png" alt="Sena Aydın Logo" />
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div
-          class="collapse navbar-collapse justify-content-end"
-          id="navbarNav"
-        >
-          <ul class="navbar-nav">
-            <li class="nav-item">
-              <a class="nav-link" href="#about">About Me</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#education">Education</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#portfolio">Portfolio</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">Contact</a>
-            </li>
-          </ul>
-        </div>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e0e0e">
+  <meta name="description"
+    content="Sena Aydın — Bilgisayar Mühendisi. Dijital ürün geliştirme, ürün süreçleri, iş analizi, yazılım geliştirme ve UI/UX tasarımı.">
+  <title>Sena Aydın | Bilgisayar Mühendisi · Dijital Ürün Geliştirme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Ana menü">
+      <a class="brand" href="#home" aria-label="Sena Aydın ana sayfa"><img src="assets/logo.png" alt="Sena Aydın"></a>
+      <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false"
+        aria-controls="nav-links"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">Hakkımda</a><a href="#expertise">Yetkinlikler</a><a href="#experience">Deneyim</a><a
+          href="#projects">Projeler</a><a href="#education">Eğitim</a><a class="nav-contact" href="#contact">İletişim
+          <span>↗</span></a>
       </div>
     </nav>
+  </header>
 
-    <section id="hero" class="hero-section">
+  <main>
+    <section class="hero section-wrap" id="home">
       <div class="container">
-        <div class="row align-items-center note">
-          <div class="col-lg-4 text-lg-start text-center mb-4 mb-lg-0">
-            <div class="note-box">
+        <div class="hero-topline"><span class="eyebrow"><i></i> BİLGİSAYAR MÜHENDİSİ · İSTANBUL</span><span
+            class="availability" style="display: none;">Dijital ürün geliştirme</span></div>
+        <!-- <div class="hero-note">
+          <p>Yazılım geliştirme ve UI/UX tasarımı deneyimimi ürün bakış açısıyla bir araya getiriyorum.</p>
+          <strong>Product Specialist</strong><span> · Kariyer odağım</span><img src="assets/star2.png" alt=""
+            aria-hidden="true">
+        </div> -->
+        <h1 class="hero-title">Yazılım ve tasarım <img class="hero-star" src="assets/star.png" alt=""
+            aria-hidden="true"><br>deneyimimle <span>dijital ürünler</span><br>geliştiriyorum.</h1>
+        <div class="hero-bottom">
+          <p>Teknik altyapımı ve tasarım deneyimimi ürün geliştirme süreçleriyle birleştirerek iş ve kullanıcı
+            ihtiyaçlarına yönelik çözümler geliştiriyorum.</p><a class="text-link" href="#about">Beni tanıyın
+            <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-index" aria-hidden="true">SA<span>✳</span>26</div>
+    </section>
+
+    <section class="section section-light" id="about">
+      <div class="container">
+        <div class="section-heading"><span class="section-kicker">01 / HAKKIMDA</span><span
+            class="heading-star">✳</span></div>
+        <div class="about-intro">
+          <div class="about-photo-wrap"><img class="about-photo" src="assets/sena-5.JPG" alt="Sena Aydın portre"></div>
+          <div class="about-copy">
+            <p class="display-copy">Merhaba, ben <em>Sena Aydın.</em></p>
+            <h2>Bilgisayar mühendisliği altyapımı yazılım, tasarım ve dijital ürün geliştirme deneyimimle
+              birleştiriyorum.</h2>
+            <p>Web ve mobil projelerde yazılım geliştirme, UI/UX tasarımı ve ürün geliştirme süreçlerinin farklı
+              aşamalarında görev aldım. Teknik geçmişim sayesinde yazılım ekiplerinin çalışma süreçlerini ve teknik
+              gereksinimleri anlayabiliyor tasarım deneyimimle kullanıcı ihtiyaçlarını, arayüzleri ve kullanıcı
+              akışlarını değerlendirebiliyorum.</p>
+            <p>Ürün ve iş gereksinimlerinin analiz edilmesi, yeni özelliklerin değerlendirilmesi, dokümantasyon, backlog
+              ve önceliklendirme süreçleri ile Agile/Scrum ekip çalışmalarında deneyim kazandım. API, JSON ve SQL
+              konularındaki teknik bilgim sayesinde ürün ihtiyaçlarını teknik açıdan da değerlendirebiliyor, farklı
+              ekipler arasında ortak bir iletişim kurabiliyorum.</p>
+            <p>Kariyer odağımı Product Specialist rolüne yönelterek kullanıcı ihtiyaçlarının anlaşılmasından ürün
+              geliştirme, test ve iyileştirme süreçlerine kadar daha fazla sorumluluk almayı hedefliyorum.</p>
+            <div class="about-tags"><span>Ürün odaklı düşünme</span><span>Teknik bakış açısı</span><span>Kullanıcı
+                deneyimi</span></div>
+          </div>
+        </div>
+        <div class="about-footnote"><span class="pink-star">✳</span>
+          <p>Bir fikrin ihtiyaçtan gereksinime, tasarımdan geliştirmeye uzanan yolculuğunda farklı ekiplerle birlikte
+            çalışmayı seviyorum.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section section-dark" id="expertise">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-kicker">02 / YETKİNLİKLER</span>
+          <span class="section-note">Farklı disiplinleri bir araya getiren çalışma alanlarım</span>
+        </div>
+
+        <h2 class="section-display">
+          Skills <span>&</span><br>Expertise
+          <img src="assets/star3.png" alt="" aria-hidden="true">
+        </h2>
+
+        <div class="skills-grid">
+
+          <!-- 01 Product Management -->
+          <article class="skill-card skill-featured">
+            <div class="skill-number">01</div>
+            <div>
+              <h3>Ürün Yönetimi</h3>
               <p>
-                Need a designer who understands<br />both creativity and code?
+                Ürün gereksinimlerinin değerlendirilmesi, kullanıcı ihtiyaçlarının anlaşılması, yeni özelliklerin
+                geliştirilmesine yönelik ihtiyaçların belirlenmesi ve ürün geliştirme süreçlerinin takibi konusunda
+                deneyim kazandım. User Stories, Acceptance Criteria, Backlog, önceliklendirme ve paydaş iletişimi
+                süreçlerine katkı sağladım.
               </p>
-              <strong>Let’s work together!</strong>
+              <div class="skill-chips">
+                <span>Product Requirements</span>
+                <span>User Stories</span>
+                <span>Acceptance Criteria</span>
+                <span>Stakeholder Communication</span>
+                <span>Backlog</span>
+              </div>
             </div>
-          </div>
-        </div>
-        <div class="row align-items-center">
-          <div class="col-lg-12 text-lg-start text-center">
-            <h1 class="hero-title">
-              Transforming ideas <br />
-              into visually
-              <img class="decorative-star" src="assets/star.png" alt="Star" />
-              impactful
-              <span class="highlight-text">
-                designs.<span class="highlight"> designs.</span>
-              </span>
-            </h1>
-          </div>
+            <img src="assets/star2.png" alt="" aria-hidden="true">
+          </article>
+
+          <!-- 02 Business Analysis -->
+          <article class="skill-card">
+            <div class="skill-number">02</div>
+            <div>
+              <h3>İş Analizi</h3>
+              <p>
+                İş ve ürün gereksinimlerinin değerlendirilmesi, kullanıcı ihtiyaçlarının analiz edilmesi ve süreçlerin
+                incelenmesi konularında deneyim kazandım. Gereksinimlerin yapılandırılması, geliştirme ihtiyaçlarının
+                dokümante edilmesi ve ürün
+                ihtiyaçlarının teknik açıdan değerlendirilmesi süreçlerine katkı sağladım.
+              </p>
+              <div class="skill-chips">
+                <span>Requirements Evaluation</span>
+                <span>Business Requirements</span>
+                <span>User Needs Analysis</span>
+                <span>Documentation</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 Agile & Project Management -->
+          <article class="skill-card">
+            <div class="skill-number">03</div>
+            <div>
+              <h3>Agile & Proje Yönetimi</h3>
+              <p>
+                Agile/Scrum metodolojileriyle yürütülen ekip çalışmalarında deneyim kazandım. Geliştirme süreçlerinin
+                planlanması, proje takibi, ekipler arası koordinasyon ve ürün geliştirme süreçlerinin ilerletilmesine
+                katkı sağladım.
+              </p>
+              <div class="skill-chips">
+                <span>Agile</span>
+                <span>Scrum</span>
+                <span>Jira</span>
+                <span>Trello</span>
+                <span>Git</span>
+                <span>GitLab</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 Testing & Quality Assurance -->
+          <article class="skill-card">
+            <div class="skill-number">04</div>
+            <div>
+              <h3>Test & Kalite</h3>
+              <p>
+                Fonksiyonel testler ve kullanıcı senaryolarının uçtan uca değerlendirilmesi konularında deneyim
+                kazandım. Hata tespiti, sorunların dokümante edilmesi ve ürünlerin kullanıcı perspektifinden
+                değerlendirilmesi süreçlerine katkı sağladım.
+              </p>
+              <div class="skill-chips">
+                <span>Functional Testing</span>
+                <span>User Scenario Testing</span>
+                <span>Bug Identification</span>
+                <span>Issue Documentation</span>
+                <span>UI/UX Evaluation</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 Software Development & API -->
+          <article class="skill-card">
+            <div class="skill-number">05</div>
+            <div>
+              <h3>Yazılım & API</h3>
+              <p>
+                Web ve mobil ürünlerin geliştirme süreçlerinde, frontend geliştirme ve teknik uygulama aşamalarında
+                deneyim kazandım. React.js, HTML, CSS ve JavaScript ile web arayüzleri geliştirdim. Postman üzerinden
+                API endpoint ve response verilerini inceleme, JSON yapılarını anlama ve SQL ile veri analizi süreçlerine
+                katkı sağladım. Ürün gereksinimlerini teknik uygulanabilirlik açısından değerlendirme konusunda deneyim
+                kazandım.
+              </p>
+              <div class="skill-chips">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>jQuery</span>
+                <span>Bootstrap</span>
+                <span>React.js</span>
+                <span>Ant Design</span>
+                <span>Recharts</span>
+                <span>Postman</span>
+                <span>Swagger</span>
+                <span>Visual Studio Code</span>
+                <span>IntelliJ IDEA</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 Data & Design -->
+          <article class="skill-card">
+            <div class="skill-number">06</div>
+            <div>
+              <h3>Veri & Tasarım</h3>
+              <p>
+                SQL ile veri analizi, dashboard ve veri görselleştirme süreçlerinde deneyim kazandım. Figma kullanarak
+                kullanıcı ihtiyaçları ve ürün gereksinimleri doğrultusunda arayüzler, kullanıcı akışları ve prototipler
+                oluşturdum. Design System, component, Auto Layout, görsel hiyerarşi ve responsive tasarım süreçlerinde
+                görev aldım. Ayrıca yapay zeka destekli araçlarla senaryo geliştirme, görsel içerik oluşturma, film
+                yapımı ve video
+                prodüksiyonu süreçlerini profesyonel düzeyde ilerletebiliyorum.
+              </p>
+              <div class="skill-chips">
+                <span>MySQL</span>
+                <span>SQL</span>
+                <span>JSON</span>
+                <span>AWS</span>
+                <span>Figma</span>
+                <span>Adobe XD</span>
+                <span>Responsive Design</span>
+                <span>Prototyping</span>
+                <span>Design Systems</span>
+                <span>Adobe Photoshop</span>
+                <span>Adobe Premiere Pro</span>
+                <span>Canva</span>
+                <span>Sketch</span>
+                <span>Kling AI</span>
+                <span>ElevenLabs</span>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <section id="about" class="section">
+
+    <section class="section experience-section" id="experience">
       <div class="container">
-        <div class="space"></div>
-        <span class="section-title">(About me)</span>
-
-        <div class="mid-title">
-          <span>My name is <span class="pink">Sena Aydın.</span></span> <br />
-          <span class="second-text"
-            >I am <span class="pink">Frontend Developer</span> and
-            <span class="pink">UI/UX Designer</span> with a strong engineering
-            background.</span
-          >
+        <div class="section-heading"><span class="section-kicker">03 / PROFESYONEL DENEYİM</span><span
+            class="heading-star">✳</span></div>
+        <h2 class="section-display dark-display">Experience<span>.</span></h2>
+        <p class="section-lead">Yazılım geliştirmeden dijital ürün süreçlerine uzanan profesyonel yolculuğum.</p>
+        <div class="timeline">
+          <article class="experience-item">
+            <div class="experience-date">06.2025 — 06.2026</div>
+            <div class="experience-main">
+              <div class="experience-title-row">
+                <div>
+                  <h3>UI Designer & Frontend Developer</h3>
+                  <p class="company">Mumi App</p>
+                </div><span class="experience-type">Mobil Ürün · Startup</span>
+              </div>
+              <ul>
+                <li>Ürün gereksinimleri, yeni özellikler ve kullanıcı ihtiyaçlarının değerlendirilmesine yönelik
+                  toplantı ve görüşmelere aktif olarak katıldım.</li>
+                <li>Ürün ihtiyaçlarının tasarım ve geliştirme süreçlerine aktarılması aşamalarında aktif rol alarak
+                  gereksinimlerin uygulanabilir çözümlere dönüştürülmesine katkı sağladım.</li>
+                <li>Yeni özelliklerin kullanıcı ihtiyaçları ve ürün gereksinimleri doğrultusunda tasarım süreçlerine
+                  aktarılmasına katkı sağladım.</li>
+                <li>Tasarım kararlarının ürün geliştirme sürecine aktarılmasına katkı sağlayarak tasarım, geliştirme ve
+                  ürün süreçleri arasında koordinasyon sağladım.</li>
+                <li>Mobil uygulamayı kullanıcı perspektifinden uçtan uca test ederek farklı kullanıcı senaryolarını,
+                  hata ve eksiklikleri ve geliştirme alanlarını tespit ettim; belirlediğim bulguları dokümante ederek
+                  gerekli iyileştirme ve geliştirmelerin tanımlanmasına katkı sağladım.</li>
+                <li>Startup çalışma yapısı içerisinde ürünün fikir, gereksinim, tasarım ve geliştirme süreçlerinin
+                  farklı aşamalarında aktif rol aldım.</li>
+                <li>ABD ve uluslararası pazarlarda yayınlanan mobil uygulamanın UI tasarım süreçlerini uçtan uca
+                  yürüttüm.</li>
+                <li>Figma kullanarak mobil uygulamanın arayüzlerini, prototiplerini ve farklı ekran boyutlarına uyumlu
+                  tasarımlarını oluşturdum.</li>
+                <li>Farklı ekran boyutları ve cihazlar için arayüz gereksinimlerini değerlendirerek mobil uygulamanın
+                  tasarım bütünlüğünün korunmasına katkı sağladım.</li>
+                <li>Mobil uygulamanın Flutter ile geliştirme sürecine dahil olarak, tasarımların teknik
+                  uygulanabilirliğini ve tasarım-geliştirme uyumunu takip ettim.</li>
+                <li>Web ürünlerinin UI tasarım ve frontend geliştirme çalışmalarında görev aldım.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-date">03.2021 — 09.2024</div>
+            <div class="experience-main">
+              <div class="experience-title-row">
+                <div>
+                  <h3>Frontend Developer</h3>
+                  <p class="company">Trendyol <span>(via BilgeAdam Teknoloji)</span></p>
+                </div><span class="experience-type">Price Comparison · A/B Test</span>
+              </div>
+              <ul>
+                <li>Trendyol Price Comparison ekibinde Frontend Developer olarak görev aldım; ürün, tasarım ve
+                  geliştirme süreçlerinde aktif rol aldım.</li>
+                <li>Product Manager'larla birebir çalışarak ihtiyaçların ve gereksinimlerin analiz edilmesine, bu
+                  ihtiyaçlara yönelik çözüm ve arayüzlerin geliştirilmesine katkı sağladım.</li>
+                <li>Ürün gereksinimleri, yeni özellikler ve kullanıcı ihtiyaçlarının değerlendirilmesine yönelik
+                  toplantı ve görüşmelere aktif olarak katıldım.</li>
+                <li>Veri ve kullanıcı ihtiyaçlarını değerlendirerek dashboard üzerinde sunulacak bilgi, filtreleme ve
+                  görselleştirme ihtiyaçlarının belirlenmesine katkı sağladım.</li>
+                <li>Ürün geliştirme süreçlerinde backlog maddeleri, geliştirme öncelikleri ve roadmap kapsamında
+                  yürütülen planlama ve değerlendirme çalışmalarına katkı sağladım.</li>
+                <li>Tasarım, geliştirme ve ürün süreçlerinin koordinasyonunda rol alarak fikir ve gereksinimlerin
+                  uygulanabilir ürün çözümlerine dönüştürülmesine katkı sağladım.</li>
+                <li>Kullanıcı geri bildirimleri, ekip içi testler ve iterasyonlar doğrultusunda tasarım ve
+                  geliştirmeleri güncelledim; teknik ve kullanıcı dokümantasyonları hazırladım.</li>
+                <li>Price Comparison Dashboard projesinin UI tasarım ve frontend geliştirme süreçlerini yürüttüm.</li>
+                <li>Figma ile component, Auto Layout, Design System, grid ve responsive tasarım prensiplerini kullanarak
+                  dashboard arayüzleri tasarladım; prototipler hazırlayarak paydaş sunumları ve geri bildirim
+                  süreçlerine dahil oldum.</li>
+                <li>React.js, HTML5, CSS3, JavaScript, Ant Design ve Recharts kullanarak dinamik dashboard, grafik,
+                  filtreleme ve pivot tablo yapıları geliştirdim.</li>
+                <li>API ve veri süreçlerinde Postman kullanarak endpointlerden veri çekme, response verilerini inceleme
+                  ve ihtiyaç duyulan verilerin analizine katkı sağladım.</li>
+                <li>Data Engineering ekibiyle birlikte çalışarak veri toplama, SQL sorguları ile veri analizleri, AWS
+                  job süreçleri, hata yönetimi ve loglama gibi teknik operasyonlara destek verdim.</li>
+                <li>Projedeki çalışmalarımın ardından şirket içerisinde A/B Test Team'e transfer oldum; A/B test
+                  süreçleri için dashboard tasarımları ve frontend geliştirme çalışmalarına destek verdim.</li>
+                <li>Agile/Scrum çalışma süreçlerinde Jira ve GitLab kullanarak ekip içi geliştirme ve proje takip
+                  süreçlerine dahil oldum.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-date">03.2018 — 10.2020</div>
+            <div class="experience-main">
+              <div class="experience-title-row">
+                <div>
+                  <h3>Frontend Developer</h3>
+                  <p class="company">BiÇözüm</p>
+                </div><span class="experience-type">Web · E-ticaret</span>
+              </div>
+              <ul>
+                <li>Kurumsal kimliğe uygun web sitesinin tasarım ve frontend geliştirme süreçlerini uçtan uca yürüttüm.
+                </li>
+                <li>Dijital pazarlama ekibiyle iş birliği içinde çalışarak kampanya ve dijital içerik süreçlerine katkı
+                  sağladım; blog ve SEO odaklı içeriklerin WordPress altyapısına entegrasyonunu gerçekleştirdim.</li>
+                <li>Tefalplus, Rowentaplus ve WMFplus gibi farklı marka projelerinde belirlenen tasarım dili
+                  doğrultusunda responsive ve kullanıcı odaklı web arayüzleri geliştirdim.</li>
+                <li>Arzum için hazırlanan kampanya mikro sitesinin frontend geliştirmesini HTML, CSS, JavaScript ve
+                  jQuery kullanarak gerçekleştirdim.</li>
+                <li>WordPress altyapısı üzerinde HTML, CSS ve PHP özelleştirmeleri gerçekleştirerek web sitesinin
+                  fonksiyonel ve görsel geliştirmelerini yaptım.</li>
+                <li>Adobe XD, Photoshop ve Illustrator kullanarak web arayüzleri, banner, ürün tanıtım ve kampanya
+                  görselleri tasarladım.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-date">2018</div>
+            <div class="experience-main">
+              <div class="experience-title-row">
+                <div>
+                  <h3>QA & Test Automation Stajyeri</h3>
+                  <p class="company">GittiGidiyor — eBay</p>
+                </div><span class="experience-type">QA · Test Automation</span>
+              </div>
+              <ul>
+                <li>QA ve Test Otomasyon ekiplerinde görev alarak yazılım test süreçlerine ve web otomasyon
+                  çalışmalarına dahil oldum.</li>
+                <li>Robot Framework kullanarak GittiGidiyor web sitesi için otomasyon test senaryoları geliştirdim ve
+                  çalıştırdım.</li>
+                <li>Docker ve Jenkins kullanımı üzerinden CI/CD ve test süreçlerinin entegrasyonu konusunda deneyim
+                  kazandım.</li>
+                <li>Git kullanarak ekip içi geliştirme ve versiyon kontrol süreçlerine dahil oldum.</li>
+                <li>Frontend ve Tasarım ekipleriyle yakın çalışarak responsive tasarım, grid sistemi ve tasarımdan koda
+                  geçiş süreçleri hakkında deneyim kazandım.</li>
+                <li>Sketch kullanarak temel UI tasarımları oluşturdum; görsel hiyerarşi, spacing, padding/margin ve
+                  tipografi gibi arayüz prensiplerini uyguladım.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-date">2017</div>
+            <div class="experience-main">
+              <div class="experience-title-row">
+                <div>
+                  <h3>IT Stajyeri</h3>
+                  <p class="company">Mercedes-Benz</p>
+                </div><span class="experience-type">Kurumsal IT</span>
+              </div>
+              <ul>
+                <li>Çok aşamalı mülakat sürecinin ardından IT departmanında yaz stajyeri olarak görev aldım.</li>
+                <li>Network altyapısı, sistem izleme, sunucu, depolama ve ağ donanımları hakkında teorik ve pratik
+                  deneyim kazandım.</li>
+                <li>Veri merkezi operasyonlarını gözlemleyerek kurumsal IT altyapısı, güvenlik sistemleri ve donanım
+                  entegrasyonları hakkında bilgi edindim.</li>
+                <li>Kurumsal bir çalışma ortamında farklı IT süreçlerini gözlemleyerek profesyonel iş hayatına ilişkin
+                  ilk deneyimimi kazandım.</li>
+              </ul>
+            </div>
+          </article>
         </div>
-        <img src="assets/sena-3.JPG" class="about-me-img" alt="Sena Aydın" />
-        <div class="about-text">
-          <span class="first-line"
-            >I bring creativity and precision to web and mobile design
-            projects.</span
-          >
-          <br />
-          <span>
-            With experience in the e-commerce sector, I’ve honed my skills in
-            creating user-friendly designs that drive conversion rates. By
-            incorporating user feedback, I effectively revise designs to meet
-            user needs. Proficient in tools like Adobe Creative Suite and Figma,
-            I am always eager to learn and innovate. Known for being a
-            collaborative and reliable team player, I excel at turning ideas
-            into visually impactful designs.
-          </span>
-        </div>
-        <div class="mid-title">
-          <span
-            >In addition to my identity as a computer engineer, I have developed
-            myself in the field of UI/UX design.</span
-          >
-          <br />
-        </div>
-        <div class="about-info">
-          <div class="row">
-            <div class="col-lg-5 info-text">
-              <span>
-                I was born on December 4, 1996, in Istanbul. I create designs in
-                fashion design and share them on my Instagram page, sennasland.
-                Writing, singing, and composing music are other hobbies of mine.
-                I have received training in music production and sound design,
-                and I am a music producer. My songs are available on all music
-                platforms. I am also receiving equestrian training and I love
-                animals.</span
-              >
-            </div>
-            <div class="desktop-logo-banners">
-              <div class="col-lg-3">
-                <img
-                  class="logo-banner"
-                  src="assets/figma-banner.png"
-                  alt="Figma"
-                />
-              </div>
-              <div class="col-lg-2">
-                <img
-                  class="logo-banner mt-5"
-                  src="assets/xd-banner.png"
-                  alt="Xd"
-                />
-              </div>
-              <div class="col-lg-2">
-                <img
-                  class="logo-banner"
-                  src="assets/sketch-banner.png"
-                  alt="Sketch"
-                />
-              </div>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-lg-1"></div>
-            <div class="col-lg-5 info-text">
-              <span>
-                I am proficient in using popular design tools like Adobe, Figma,
-                Sketch, Webflow etc., actively and effectively. I believe I add
-                value to the team I work with. I can turn every sentence into a
-                design. I am dynamic and eager to learn. I am a collaborative
-                and well-liked team player. I believe my visual skills set me
-                apart. Since I also know the development stages of a design,
-                this is a great advantage for the team I am part of and the
-                tasks at hand.</span
-              >
-            </div>
-            <div class="desktop-logo-banners">
-              <div class="col-lg-3 mt-2">
-                <img class="logo-banner" src="assets/ps-banner.png" alt="Ps" />
-              </div>
-              <div class="col-lg-3 mt-5">
-                <img
-                  class="logo-banner"
-                  src="assets/webflow-banner.png"
-                  alt="Webflow"
-                />
-              </div>
-            </div>
-          </div>
-          <div class="row mobil-logo-banners mobil-logo-banner mt-3">
-            <div class="col-md-1 col-sm-1"></div>
-            <div class="col-md-2 col-sm-2">
-              <img src="assets/figma-banner.png" alt="Figma" />
-            </div>
-            <div class="col-md-2 col-sm-2">
-              <img src="assets/xd-banner.png" alt="Xd" />
-            </div>
-            <div class="col-md-2 col-sm-2">
-              <img src="assets/sketch-banner.png" alt="Sketch" />
-            </div>
-            <div class="col-md-2 col-sm-2">
-              <img src="assets/ps-banner.png" alt="Ps" />
-            </div>
-            <div class="col-md-2 col-sm-2">
-              <img src="assets/webflow-banner.png" alt="Webflow" />
-            </div>
-            <div class="col-md-1 col-sm-1"></div>
-          </div>
-        </div>
-        <section class="section">
-          <h1 class="skills-title">
-            Design <br />
-            &nbsp;&nbsp; & Develop
-            <div class="divider"></div>
-          </h1>
-
-          <div class="container">
-            <div class="row">
-              <div class="col-lg-3 skills-card">
-                <div class="card-header">
-                  <span class="card-title">HTML</span>
-                  <img
-                    src="assets/star2.png"
-                    alt="star icon"
-                    class="card-icon"
-                  />
-                </div>
-                <p class="card-text">
-                  I create scalable, SEO-friendly structures that enhance the
-                  user experience.
-                </p>
-                <div class="card-wrapper">
-                  <img
-                    src="assets/html5.png"
-                    alt="html5 icon"
-                    class="card-wrapper-icon"
-                  />
-                </div>
-              </div>
-              <div class="col-lg-3 skills-card">
-                <div class="card-header">
-                  <span class="card-title">CSS</span>
-                  <img
-                    src="assets/star2.png"
-                    alt="star icon"
-                    class="card-icon"
-                  />
-                </div>
-                <p class="card-text">
-                  I use modern CSS techniques to design scalable, responsive,
-                  and visually appealing interfaces.
-                </p>
-                <div class="card-wrapper">
-                  <img
-                    src="assets/css3.png"
-                    alt="css3 icon"
-                    class="card-wrapper-icon"
-                  />
-                </div>
-              </div>
-              <div class="col-lg-3 skills-card">
-                <div class="card-header">
-                  <span class="card-title">JAVASCRIPT</span>
-                  <img
-                    src="assets/star2.png"
-                    alt="star icon"
-                    class="card-icon"
-                  />
-                </div>
-                <p class="card-text">
-                  I use modern JavaScript features to create dynamic and
-                  interactive user experiences.
-                </p>
-                <div class="card-wrapper">
-                  <img
-                    src="assets/javascript.png"
-                    alt="javascript icon"
-                    class="card-wrapper-icon"
-                  />
-                </div>
-              </div>
-              <div class="col-lg-3 skills-card">
-                <div class="card-header">
-                  <span class="card-title">REACT JS</span>
-                  <img
-                    src="assets/star2.png"
-                    alt="star icon"
-                    class="card-icon"
-                  />
-                </div>
-                <p class="card-text">
-                  I use React.js to build performance-driven, reusable, and
-                  scalable user interfaces.
-                </p>
-                <div class="card-wrapper">
-                  <img
-                    src="assets/react.png"
-                    alt="react icon"
-                    class="card-wrapper-icon"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="sub-title">
-            <span
-              >I combine <span class="pink">aesthetics</span> and
-              <span class="pink">functionality</span> at every step, from design
-              to development. Crafting user-centric, effective, and innovative
-              solutions.</span
-            >
-          </div>
-        </section>
       </div>
     </section>
 
-    <section id="education" class="section">
-      <span class="section-title">(Education)</span>
-      <div class="container education-container">
-        <div class="row">
-          <div class="col-lg-3">
-            <img
-              class="education-image"
-              src="assets/sena-4.JPG"
-              alt="Sena Aydın"
-            />
-          </div>
-          <div class="col-lg-6 education-list">
-            <div class="mt-2">
-              <span class="education-title"
-                >Bachelor of Computer Engineering</span
-              >
-              <br />
-              <span class="education-text">Trakya University, 2014-2018 </span>
-              <br />
-              <span class="education-info"
-                >Concentration: Frontend Development</span
-              >
-            </div>
-            <div class="mt-2">
-              <span class="education-title"
-                >Microsoft Web and Mobile Development Expertise Training
-              </span>
-              <br />
-              <span class="education-text"
-                >Bahcesehir University, Wissen Akademie, 2018-2019</span
-              >
-              <br />
-              <span class="education-info"
-                >Specialization: Full Stack Development</span
-              >
-            </div>
-            <div class="mt-2">
-              <span class="education-title">English Course </span> <br />
-              <span class="education-text"
-                >American Culture, B2 Level (8 Months), 2016
-              </span>
-              <br />
-              <span class="education-info"
-                >Throughout my English course, I improved my grammar and
-                vocabulary.</span
-              >
-            </div>
-            <div class="mt-2">
-              <span class="education-title">High School - Science-Math</span>
-              <br />
-              <span class="education-text">Rainbow College, 2010-2014 </span>
-              <br />
-              <span class="education-info"
-                >Honors: Valedictorian of the School</span
-              >
-            </div>
-          </div>
-          <div class="col-lg-3">
-            <span class="text">
-              I have always been a successful student throughout my education.
-              While studying Computer Engineering, it was clear from the first
-              year which field I wanted to pursue. I took a leading role in
-              design and front-end development in projects during my school
-              years. Additionally, I often took on leadership responsibilities
-              in team projects.</span
-            >
-          </div>
-        </div>
-        <div class="education-divider"></div>
-      </div>
-    </section>
-
-    <section id="portfolio" class="section">
-      <div class="space"></div>
-      <span class="section-title">(Portfolio)</span>
+    <section class="section projects-section" id="projects">
       <div class="container">
-        <h1 class="portfolio-title">
-          P<span class="o-container"
-            >O
-            <img
-              src="assets/star4.png"
-              alt="star icon"
-              class="portfolio-star-icon"
-            /> </span
-          >RTFOLIO
-        </h1>
-        <div class="portfolio-text-container">
-          <div class="row">
-            <div class="col-lg-6"></div>
-            <div class="col-lg-6 portfolio-text">
-              <span
-                >Design is more than aesthetics; it's about creating
-                experiences. I blend creativity with functionality to craft
-                designs that not only look great but feel intuitive.</span
-              >
-            </div>
-          </div>
-
-          <div class="row">
-            <div class="col-lg-2"></div>
-            <div class="col-lg-6 portfolio-text">
-              <span
-                >I focus on user-centered designs that enhance engagement,
-                ensuring seamless and enjoyable interactions.With a background
-                in frontend development, I’m now expanding my expertise in UI/UX
-                design. While I may have fewer projects in this field, I’m
-                actively working on new ones.</span
-              >
-            </div>
-            <div class="col-lg-2"></div>
-          </div>
-
-          <div class="row">
-            <div class="col-lg-6 portfolio-text">
-              <span
-                >My design scope includes UI/UX, logo design, website and mobile
-                app designs, as well as printed products. I'm always open to new
-                collaborations and creative challenges!</span
-              >
-            </div>
-            <div class="col-lg-4"></div>
-          </div>
+        <div class="section-heading"><span class="section-kicker">04 / SEÇİLİ ÇALIŞMALAR</span><span
+            class="section-note">Görselleri büyütmek için kartları seçin</span></div>
+        <h2 class="section-display">Selected <span>Projects</span><img src="assets/star4.png" alt="" aria-hidden="true">
+        </h2>
+        <p class="section-lead">Web ve mobil arayüz tasarımları, dijital deneyimler ve görsel çalışmalar. Proje kartları
+          tasarım portfolyomdan seçilmiştir.</p>
+        <div class="project-grid">
+          <button class="project-card project-large" data-image="assets/MERCEDESBENZ-1.png"
+            data-title="Mercedes-Benz — Web / UI Design"><img src="assets/MERCEDESBENZ-1.png"
+              alt="Mercedes-Benz web tasarım çalışması"><span class="project-meta"><span><b>Mercedes-Benz</b><small>Web
+                  / UI Design</small></span><i>↗</i></span></button>
+          <button class="project-card" data-image="assets/Piapiri Mobile App Redesing 1x.png"
+            data-title="Piapiri — Mobile App Redesign"><img src="assets/Piapiri Mobile App Redesing 1x.png"
+              alt="Piapiri mobil uygulama tasarımı"><span class="project-meta"><span><b>Piapiri</b><small>Mobile App
+                  Redesign</small></span><i>↗</i></span></button>
+          <button class="project-card" data-image="assets/BOYNER.png" data-title="Boyner — E-commerce UI"><img
+              src="assets/BOYNER.png" alt="Boyner arayüz tasarımı"><span
+              class="project-meta"><span><b>Boyner</b><small>E-commerce UI</small></span><i>↗</i></span></button>
+          <button class="project-card" data-image="assets/ETS.png" data-title="Etstur — Web UI"><img
+              src="assets/ETS.png" alt="Etstur web tasarımı"><span class="project-meta"><span><b>Etstur</b><small>Web
+                  UI</small></span><i>↗</i></span></button>
+          <button class="project-card" data-image="assets/Figensoft.png" data-title="Figensoft — Web Design"><img
+              src="assets/Figensoft.png" alt="Figensoft web tasarımı"><span
+              class="project-meta"><span><b>Figensoft</b><small>Web Design</small></span><i>↗</i></span></button>
+          <button class="project-card" data-image="assets/e-sim.png" data-title="E-SIM — Digital Product UI"><img
+              src="assets/e-sim.png" alt="E-SIM dijital ürün arayüzü"><span
+              class="project-meta"><span><b>E-SIM</b><small>Digital Product UI</small></span><i>↗</i></span></button>
+          <button class="project-card" data-image="assets/GETIR.png" data-title="Getir — UI Concept"><img
+              src="assets/GETIR.png" alt="Getir arayüz çalışması"><span class="project-meta"><span><b>Getir</b><small>UI
+                  Concept</small></span><i>↗</i></span></button>
+          <button class="project-card" data-image="assets/poster-1.png" data-title="Poster Series — Graphic Design"><img
+              src="assets/poster-1.png" alt="Poster tasarım serisi"><span class="project-meta"><span><b>Poster
+                  Series</b><small>Graphic Design</small></span><i>↗</i></span></button>
         </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Mercedes Benz</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >As a car enthusiast, redesigning the website of my dream car was an incredibly enjoyable experience.❤️‍🔥😍</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-
-          <img src="assets/MERCEDESBENZ-1.png" alt="mercedesbenz" class="item-mockup-image" />
-        </div>
-
-        
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Piapiri</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >Case work for Piapiri.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-
-          <img src="assets/Piapiri Mobile App Redesing 1x.png" alt="piapiri" class="item-mockup-image" />
-        </div>
-
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Boyner</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >This UI/UX redesign project focuses on enhancing the Boyner
-                  mobile application by improving the overall user experience
-                  and visual appeal. The goal was to refine the shopping
-                  journey, streamline navigation, and create a more intuitive
-                  and engaging interface.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-
-          <img src="assets/BOYNER.png" alt="boyner" class="item-mockup-image" />
-        </div>
-
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">FigenSoft</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >Case work for FigenSoft.🌍✨</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-
-          <img src="assets/Figensoft.png" alt="figensoft" class="item-mockup-image" />
-        </div>
-
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">E-Sim</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >Case work for E-Sim for FigenSoft.📱</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-
-          <img src="assets/e-sim.png" alt="e-sim" class="item-mockup-image" />
-        </div>
-
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Etstur</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >This is a UI/UX redesign project aimed at enhancing the user
-                  experience and visual aesthetics of the Etstur mobile
-                  application. The focus was on improving usability, simplifying
-                  navigation, and creating a more engaging interface.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-
-          <img src="assets/ETS.png" alt="etstur" class="item-mockup-image" />
-        </div>
-
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Getir</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >Getir’s mobile interface has been redesigned to enhance user
-                  experience and achieve a more modern look.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <img src="assets/GETIR.png" alt="Getir" class="item-mockup-image" />
-        </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Noire Étoile</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >Noire Étoile was designed as a fictional brand representing
-                  luxury and elegance. Meaning "Black Star" in French, this name
-                  combines mystery, sophistication, and radiance to create a
-                  high-end brand identity.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <div class="row mt-3">
-            <div class="col-lg-6">
-              <img
-                src="assets/Noire Étoile 2.jpg"
-                alt="Noire Étoile"
-                class="item-image"
-              />
-            </div>
-            <div class="col-lg-6">
-              <img
-                src="assets/Noire Étoile 3.jpg"
-                alt="Noire Étoile"
-                class="item-image"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Hepsiburada</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >The homepage of Hepsiburada has been redesigned to be more
-                  UI/UX friendly. The search bar has been made more
-                  prominent.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <div class="row mt-3">
-            <div class="col-lg-1"></div>
-            <div
-              class="col-lg-3 d-flex justify-content-center align-items-center"
-            >
-              <img
-                src="assets/hepsiburada-logo-2.png"
-                alt="Hepsiburada"
-                class="brand-logo"
-              />
-            </div>
-            <div class="col-lg-8 d-flex item-mockup-container">
-              <img
-                src="assets/hepsiburada1.png"
-                alt="Hepsiburada"
-                class="item-mockup-image"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Zara</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >Zara's homepage design has been redesigned in line with its
-                  minimalistic style.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <div class="row mt-3">
-            <div class="col-lg-1"></div>
-            <div
-              class="col-lg-3 d-flex justify-content-center align-items-center"
-            >
-              <img
-                src="assets/zara-logo.jpg"
-                alt="Zara"
-                class="brand-logo round"
-              />
-            </div>
-            <div class="col-lg-8 d-flex item-mockup-container">
-              <img
-                src="assets/zara 1.jpg"
-                alt="Zara"
-                class="item-mockup-image"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Groupe Seb</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >The user interface for service solutions has been designed
-                  and developed. Groupe SEB includes the brands Tefal, Rowenta,
-                  Moulinex, Lagostina, and Krups.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <div class="row mt-3">
-            <div class="col-lg-1"></div>
-            <div
-              class="col-lg-3 d-flex justify-content-center align-items-center"
-            >
-              <img
-                src="assets/groupe-seb-logo.png"
-                alt="Groupe Seb"
-                class="brand-logo round"
-              />
-            </div>
-            <div class="col-lg-8 d-flex item-mockup-container">
-              <img
-                src="assets/groupe seb 1.jpg"
-                alt="Groupe Seb"
-                class="item-mockup-image"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Ikea</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >A Sleek & Minimal Slider Design. I replaced the categories
-                  section on IKEA’s homepage with a minimal slider.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <div class="row mt-3">
-            <div class="col-lg-1"></div>
-            <div
-              class="col-lg-3 d-flex justify-content-center align-items-center"
-            >
-              <img
-                src="assets/Ikea-logo.jpg"
-                alt="Ikea"
-                class="brand-logo round"
-              />
-            </div>
-            <div class="col-lg-8 d-flex item-mockup-container">
-              <img
-                src="assets/Ikea 1.JPG"
-                alt="Ikea"
-                class="item-mockup-image"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Luméa</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >Luméa is a fictional cosmetics brand that embodies elegance
-                  and natural beauty. The logo design follows a minimalist and
-                  modern approach, emphasizing the brand’s luxurious and
-                  sophisticated identity. As part of this project, two different
-                  logo designs in a similar style were created.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <div class="row mt-3">
-            <div class="col-lg-6">
-              <img src="assets/Lumea 1.jpg" alt="Luméa" class="item-image" />
-            </div>
-            <div class="col-lg-6">
-              <img src="assets/Lumea 2.jpg" alt="Luméa" class="item-image" />
-            </div>
-          </div>
-        </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Sonique</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >Sonique is a fictional brand created as a design concept for
-                  a music studio and store. It offers a modern identity inspired
-                  by sound waves, featuring a sleek and futuristic aesthetic.
-                  This project showcases branding and web design for a
-                  music-focused platform.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <div class="row mt-3">
-            <div class="col-lg-1"></div>
-            <div
-              class="col-lg-3 d-flex justify-content-center align-items-center"
-            >
-              <img
-                src="assets/Sonique-logo.png"
-                alt="Sonique"
-                class="brand-logo round"
-              />
-            </div>
-            <div class="col-lg-8 d-flex item-mockup-container">
-              <img
-                src="assets/Sonique 1.jpg"
-                alt="Sonique"
-                class="item-mockup-image"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Vellora</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >Vellora is a fictional fashion brand designed to reflect
-                  modern sophistication. Deep tones and soft accents emphasize
-                  luxury, elegance, and trustworthiness. Two different logo
-                  designs were created, each highlighting different aspects of
-                  the brand’s aesthetic and identity.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <div class="row mt-3">
-            <div class="col-lg-6">
-              <img
-                src="assets/vellora 1.jpg"
-                alt="Vellora"
-                class="item-image"
-              />
-            </div>
-            <div class="col-lg-6">
-              <img
-                src="assets/vellora 2.jpg"
-                alt="Vellora"
-                class="item-image"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Spotify</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >The Spotify login screen has been redesigned with a modern
-                  look.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <div class="row mt-3">
-            <div class="col-lg-1"></div>
-            <div
-              class="col-lg-3 d-flex justify-content-center align-items-center"
-            >
-              <img
-                src="assets/spotify-logo.png"
-                alt="Spotify"
-                class="brand-logo"
-              />
-            </div>
-            <div class="col-lg-8 d-flex item-mockup-container">
-              <img
-                src="assets/spotify 1.JPG"
-                alt="Spotify"
-                class="item-mockup-image"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Vatan Computer</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >New sections have been added to enhance Vatan Computer’s
-                  homepage.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <div class="row mt-3">
-            <div class="col-lg-1"></div>
-            <div
-              class="col-lg-3 d-flex justify-content-center align-items-center"
-            >
-              <img
-                src="assets/vatan-computer-logo.jpg"
-                alt="Vatan Computer"
-                class="brand-logo round"
-              />
-            </div>
-            <div class="col-lg-8 d-flex item-mockup-container">
-              <img
-                src="assets/vatan-computer-1.JPG"
-                alt="Vatan Computer"
-                class="item-mockup-image"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="item-container">
-          <div class="line"></div>
-          <div class="item-wrapper mt-5">
-            <span class="item-title">Poster Designs</span>
-            <div class="row">
-              <div class="col-lg-2"></div>
-              <div class="col-lg-8 mt-4 mb-4">
-                <span class="item-text"
-                  >Some poster designs I created for digital sales.</span
-                >
-              </div>
-              <div class="col-lg-2"></div>
-            </div>
-          </div>
-          <div class="row mt-3">
-            <div class="col-lg-4">
-              <img src="assets/poster-1.png" alt="Poster" class="item-image" />
-            </div>
-            <div class="col-lg-4">
-              <img src="assets/poster-2.png" alt="Poster" class="item-image" />
-            </div>
-            <div class="col-lg-4">
-              <img src="assets/poster-3.png" alt="Poster" class="item-image" />
-            </div>
-          </div>
-        </div>
-        <div class="divider"></div>
+        <p class="project-disclaimer">Not: Bu bölüm seçili tasarım çalışmalarını gösterir. Şirket isimleri proje
+          bağlamını belirtir, ilgili şirketlerde çalışma ilişkisi veya onay anlamına gelmez.</p>
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <div class="space"></div>
-      <span class="section-title">(Contact)</span>
+    <section class="section section-light education-section" id="education">
       <div class="container">
-        <div class="row">
-          <div class="col-lg-6">
-            <div class="contact-wrapper">
-              <span class="contact-title">LET'S CONNECT</span> <br />
-              <span class="contact-subtitle"
-                >You can find me on social media.</span
-              >
-              <div class="row mt-3">
-                <div class="col-lg-6 col-md-6">
-                  <span class="contact-text"
-                    >Explore My Design Portfolio 🎨 Check out my LinkedIn for my
-                    professional background and projects. You can also visit my
-                    Behance profile to explore my UI/UX designs, branding
-                    projects, and creative works. Let's connect and
-                    collaborate!</span
-                  >
-                </div>
-                <div class="col-lg-6 col-md-6">
-                  <span class="contact-text"
-                    >Listen to My Music! 🎵 You can listen to my songs on
-                    Spotify and other music platforms. I create unique melodies,
-                    blending emotions with sound. Don't forget to follow me to
-                    stay updated on my latest releases!</span
-                  >
-                </div>
-              </div>
-            </div>
-            <img class="contact-star" src="assets/star2.png" alt="Star" />
+        <div class="section-heading"><span class="section-kicker">05 / EĞİTİM & GELİŞİM</span><span
+            class="heading-star">✳</span></div>
+        <div class="education-layout">
+          <div>
+            <h2 class="section-display dark-display">Learning<br><span>& Growth.</span></h2>
+            <p class="section-lead">Teknik altyapımı ve profesyonel yetkinliklerimi sürekli geliştirmeye önem veriyorum.
+            </p><img class="education-photo" src="assets/sena-4.JPG" alt="Sena Aydın">
           </div>
-          <div class="col-lg-6">
-            <div class="social-media-wrapper">
-              <span class="social-media-title">LINKEDIN</span>
-              <a
-                href="https://www.linkedin.com/in/senaaydxn/"
-                class="social-media-link"
-                >senaaydxn</a
-              >
-              <br />
-              <span class="social-media-title">BEHANCE</span>
-              <a
-                href="https://www.behance.net/senaaydxn"
-                class="social-media-link"
-                >senaaydxn</a
-              ><br />
-              <span class="social-media-title">DRIBBBLE</span>
-              <a href="https://dribbble.com/senaaydxn" class="social-media-link"
-                >senaaydxn</a
-              ><br />
-              <span class="social-media-title">INSTAGRAM</span>
-              <a
-                href="https://www.instagram.com/senaaydxn/"
-                class="social-media-link"
-                >senaaydxn</a
-              ><br />
-              <span class="social-media-title">SPOTIFY</span>
-              <a
-                href="https://open.spotify.com/intl-tr/artist/36U4VFVV42yOckFluBItoY?si=tMEZ9hSbSJ6L-GvmBT-zFw"
-                class="social-media-link"
-                >Sena Aydın</a
-              ><br />
-              <span class="social-media-title">YOUTUBE</span>
-              <a
-                href="https://www.youtube.com/@senaaydxn"
-                class="social-media-link"
-                >senaaydxn</a
-              ><br />
-              <span class="social-media-title">EMAIL</span>
-              <a href="mailto:senaaydxn@gmail.com" class="social-media-link"
-                >senaaydxn@gmail.com</a
-              >
+          <div class="education-list">
+
+            <div class="education-group">
+              <h3 class="education-group-title">EĞİTİM</h3>
+
+              <article>
+                <span>2014 — 2018</span>
+                <div>
+                  <h3>Bilgisayar Mühendisliği</h3>
+                  <p>Trakya Üniversitesi · Edirne</p>
+                </div>
+              </article>
+
+              <article>
+                <span>2010 — 2014</span>
+                <div>
+                  <h3>Fen-Matematik</h3>
+                  <p>Özel Gökkuşağı Anadolu Lisesi · Okul birinciliği</p>
+                </div>
+              </article>
             </div>
+
+            <div class="education-group" style="margin-top: 16px;">
+              <h3 class="education-group-title">KURSLAR & SERTİFİKALAR</h3>
+
+              <article>
+                <span>2024 — 2025</span>
+                <div>
+                  <h3>Müzik Prodüksiyonu ve Ses Tasarımı</h3>
+                  <p>Nişantaşı Üniversitesi · Acunmedya Akademi</p>
+                </div>
+              </article>
+
+              <article>
+                <span>2018 — 2019</span>
+                <div>
+                  <h3>Microsoft Yazılım — Web ve Mobil Uzmanlığı</h3>
+                  <p>Bahçeşehir Üniversitesi · Wissen Akademie · 800 saat</p>
+                </div>
+              </article>
+
+              <article>
+                <span>2017</span>
+                <div>
+                  <h3>Women Techmakers Edirne</h3>
+                  <p>Trakya Üniversitesi</p>
+                </div>
+              </article>
+
+              <article>
+                <span>2016</span>
+                <div>
+                  <h3>İngilizce Kursu — B2</h3>
+                  <p>American Culture · 8 ay</p>
+                </div>
+              </article>
+
+              <article>
+                <span>2015</span>
+                <div>
+                  <h3>Türkiye Teknoloji Buluşmaları</h3>
+                  <p>E-ticaret SEM</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="language-box">
+              <span>DİLLER</span>
+              <p><b>Türkçe</b> Ana dil <i></i> <b>İngilizce</b> B2 · Upper-Intermediate</p>
+            </div>
+
           </div>
+
         </div>
       </div>
     </section>
 
-    <footer class="text-center">
-      <p>© 2025 Sena Aydın</p>
-    </footer>
+    <section class="section personal-section">
+      <div class="container personal-inner"><span class="section-kicker">06 / KİŞİSEL İLGİ ALANLARI</span>
+        <div>
+          <h2>Yaratıcılık yalnızca işimin değil, hayatımın da bir parçası. <span class="music-note">♫</span></h2>
+          <p>Şarkı yazmayı, söylemeyi ve bestelemeyi seviyorum. Müzik prodüktörüyüm ve şarkılarım tüm müzik
+            platformlarında yer alıyor. Fitness ve sporla ilgilenmeyi,
+            arabaları ve hayvanları çok seviyorum. Estetik bakış açımla hayatın her alanını güzelleştirmek hayat
+            amaçlarımdan.
+          </p>
+        </div>
+      </div>
+    </section>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
-  </body>
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading"><span class="section-kicker">07 / İLETİŞİM</span><span class="section-note">Yeni
+            fırsatlara ve iş birliklerine açığım</span></div>
+        <h2 class="contact-heading">Birlikte<br><span>üretelim.</span><img src="assets/star2.png" alt=""
+            aria-hidden="true"></h2>
+        <div class="contact-bottom">
+          <div>
+            <p class="contact-intro">Yazılım, tasarım ve ürün geliştirme deneyimlerimi bir araya getiren kullanıcı
+              odaklı dijital çözümler üzerine konuşmak ve iş birliği için benimle iletişime
+              geçebilirsiniz.</p><a class="email-link" href="mailto:senaaydxn@gmail.com">senaaydxn@gmail.com
+              <span>↗</span></a>
+          </div>
+          <div class="social-links"><a href="https://www.linkedin.com/in/senaaydxn/" target="_blank"
+              rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/senaaydxn" target="_blank"
+              rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.behance.net/senaaydxn" target="_blank"
+              rel="noreferrer">Behance <span>↗</span></a><a href="https://dribbble.com/senaaydxn" target="_blank"
+              rel="noreferrer">Dribbble <span>↗</span></a><a href="https://www.instagram.com/sennasland/"
+              target="_blank" rel="noreferrer">Instagram <span>↗</span></a><a
+              href="https://open.spotify.com/intl-tr/artist/36U4VFVV42yOckFluBItoY" target="_blank"
+              rel="noreferrer">Spotify <span>↗</span></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><span>© <span id="year"></span> Sena Aydın</span><span>Computer Engineer · Digital Product
+        Development</span><a href="#home">Başa dön ↑</a></div>
+  </footer>
+
+  <dialog class="image-dialog" aria-label="Proje görseli"><button class="dialog-close"
+      aria-label="Görseli kapat">×</button><img src="" alt="">
+    <p></p>
+  </dialog>
+</body>
+
 </html>
