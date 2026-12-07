@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/senaaydxn"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
   <a href="https://www.behance.net/senaaydxn"><img src="https://img.shields.io/badge/-Behance-%231776F2?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
   <a href="https://dribbble.com/senaaydxn"><img src="https://img.shields.io/badge/-Dribbble-%23EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble"></a>
-  <a href="https://www.instagram.com/senaaydxn"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.instagram.com/sennasland"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://open.spotify.com/intl-tr/artist/36U4VFVV42yOckFluBItoY?si=_GtqvkvPQN6RopsnJKQvoQ"><img src="https://img.shields.io/badge/-Spotify-%231DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify"></a>
   <a href="https://www.youtube.com/@senaaydxn"><img src="https://img.shields.io/badge/-YouTube-%23FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
