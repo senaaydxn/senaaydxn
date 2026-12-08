@@ -49,3 +49,75 @@ document.addEventListener('DOMContentLoaded', () => {
     revealTargets.forEach(target => { target.classList.add('reveal'); observer.observe(target); });
   }
 });
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  const productElements = document.querySelectorAll(
+    ".product-step, .decision-card, .foundation-card, .case-block"
+  );
+
+  if (!("IntersectionObserver" in window)) {
+    return;
+  }
+
+  const productObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.12
+    }
+  );
+
+  productElements.forEach((element) => {
+    element.classList.add("product-reveal");
+    productObserver.observe(element);
+  });
+});
+
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  const caseSection = document.querySelector("#discovery-case");
+
+  if (!caseSection) return;
+
+  const elements = caseSection.querySelectorAll(
+    ".discovery-card, .persona-card, .solution-item, " +
+    ".technical-grid article, .metrics-grid article, " +
+    ".test-row, .priority-column"
+  );
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  if (reducedMotion || !("IntersectionObserver" in window)) {
+    return;
+  }
+
+  elements.forEach((element) => {
+    element.classList.add("discovery-reveal");
+  });
+
+  const observer = new IntersectionObserver(
+    (entries, currentObserver) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          currentObserver.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.12
+    }
+  );
+
+  elements.forEach((element) => observer.observe(element));
+});
